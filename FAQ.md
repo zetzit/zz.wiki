@@ -41,7 +41,12 @@ ZZ has no FFI. it is simply a C transpiler. You can freely include any C header,
 
 This is a major feature and will not change. ZZ will always be C because C is the standard interface for system libraries.
 
+#### ZZ in french is semi-offensive
 
+I had no idea. But it is funny, because coq. 
 
+#### C will never be replaced.
+
+it sounds backwards to say that at first, but i do agree with the sentiment. C is the defacto standard system language. That's why ZZ is a C transpiler rather than a new toolchain. You can mix and match it with C or other transpilers as you see fit. It's not a "replace" but rather an "enhance".
 
 
