@@ -35,7 +35,11 @@ honestly rust is a pretty good language for desktop cli tools. Maybe some day zz
 Some languages take away the responsibility from the programmer by adding runtime checks. ZZ does not. 
 You will still have to think about buffer overflows, but ZZ makes sure you did in fact think about them by forcing you to write a proof. This is more work, but significantly less work than something like coq, because zz can autogenerate a large amount of proofs from the instruction code.
 
+#### how to interface with standard, non-ZZ C code / FFI?
 
+Z has no FFI. it is simply a C transpiler. You can freely include any C header, and include ZZ generated C code in other C files. The only thing it cannot do is prove the C code, so you may occasionally need to wrap things in an unsafe {} block. No additional tools are needed to write nodejs modules for example, or put ZZ into your existing embedded toolchain.
+
+This is a major feature and will not change. ZZ will always be C because C is the standard interface for system libraries.
 
 
 
