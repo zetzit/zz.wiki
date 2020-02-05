@@ -62,3 +62,15 @@ it sounds backwards to say that at first, but i do agree with the sentiment. C i
 
 Most of the heavy lifting is actually done by the SMT solver, which are backed by hard science.
 the zz transpilers to C and to SMT are not formally verified, because the language is too much in flux to make the effort worth it yet.
+
+
+#### does this mean some other persons library is guaranteed to behave correctly?
+
+not completely. zz does enforce all api contracts specified with the model keyword, but it doesn't force anyone to add those contracts.
+
+it is thinkable that a community will come up with useful defacto standard contracts, such as the standard err::checked() theory which forces a user of a function to check its error code.
+
+
+
+
+
