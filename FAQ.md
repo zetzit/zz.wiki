@@ -58,4 +58,7 @@ I had no idea. But it is funny, because coq.
 
 it sounds backwards to say that at first, but i do agree with the sentiment. C is the defacto standard system language. That's why ZZ is a C transpiler rather than a new toolchain. You can mix and match it with C or other transpilers as you see fit. It's not a "replace" but rather an "enhance".
 
+#### is ZZ itself formally verified?
 
+Most of the heavy lifting is actually done by the SMT solver, which are backed by hard science.
+the zz transpilers to C and to SMT are not formally verified, because the language is too much in flux to make the effort worth it yet.
