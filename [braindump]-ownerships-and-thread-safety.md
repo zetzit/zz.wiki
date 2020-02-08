@@ -179,9 +179,13 @@ fn main() {
    A a;
    {
       int m = 0;
+
+      // error: violation of callsite constrain lifetime(x) >= lifetime(a)
+      //   lifetime(x) = 8399278
+      //   lifetime(a) = 178287123
+
       put_in_struct(&a, &m);
 
-      // error: m dropped at 8399278, before its lifetime of 178287123
    }
 
 }
