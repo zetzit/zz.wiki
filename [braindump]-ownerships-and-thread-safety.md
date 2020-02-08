@@ -155,3 +155,35 @@ fn main() {
    just_a_quick_borrow(a);
 }
 ```
+
+that's less powerful and has edge cases, but naturally follows programming flow.
+
+"the pointer i'm putting into the function, exists as long as the function exists"
+
+unfortunately the error messages with free integers are pretty bad
+
+```
+struct A {
+   int *x;
+}
+
+fn put_in_struct(A * a, int *x)
+   model lifetime(x) >= lifetime(a)
+{
+   a->x = x;
+}
+
+
+fn main() {
+
+   A a;
+   {
+      int m = 0;
+      put_in_struct(&a, &m);
+
+      // error: m dropped at 8399278, before its lifetime of 178287123
+   }
+
+}
+
+```
