@@ -191,3 +191,12 @@ fn main() {
 }
 
 ```
+
+
+which is why i wanted to introduce "atoms" which are a single global enum with anonymous order value.
+
+```
+atom Bob;
+atom Peter;
+static_assert(Bob != Peter);
+```
