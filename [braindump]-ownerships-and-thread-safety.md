@@ -180,12 +180,13 @@ fn main() {
    {
       int m = 0;
 
-      // error: violation of callsite constrain lifetime(x) >= lifetime(a)
-      //   lifetime(x) = 8399278
-      //   lifetime(a) = 178287123
 
       put_in_struct(&a, &m);
 
+      // error: violation of callsite constrain for drop(m)
+      //   lifetime(x) == 8399278
+      //     for:
+      //   lifetime(x) == 178287123
    }
 
 }
