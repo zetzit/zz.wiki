@@ -128,7 +128,7 @@ fn main() {
 
 cool demo, but super awkward in practice. 
 
-a more practical approach would be to define lifetime as a free integer comparable to scopes
+a more practical approach would be to define lifetime as a free integer between zero and infinite
 
 
 ```
