@@ -177,12 +177,11 @@ fn put_in_struct(A * a, int *x)
 fn main() {
 
    A a;
-   {
+   for (;;) {
       int m = 0;
-
-
       put_in_struct(&a, &m);
 
+      break;
       // error: violation of callsite constrain for drop(m)
       //   lifetime(x) == 8399278
       //     for:
