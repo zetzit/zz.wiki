@@ -143,7 +143,8 @@ fn own_something(int * a)
 fn just_a_quick_borrow(int *a)
 {
    own_something(a) 
-   // error: implicit model of just_a_quick_borrow requires lifetime(a) > lifetime(just_a_quick_borrow)
+   // error: implicit model of just_a_quick_borrow requires
+   //    lifetime(a) > lifetime(just_a_quick_borrow)
 }
 
 fn main() {
