@@ -71,5 +71,26 @@ module.exports = require('bindings')('mything');
 ```
 
 so change that to your liking.
+
+
+# C/Android 
+
+to use zz in android, use the Cmakefile available with
+
+```toml
+[[artifacts]]
+name = "mything"
+type = "cmake"
+main = "mything::mymodule"              
+``` 
+
+and include that in your android native Cmakefile
+
+Android is linux, so no further integration is required.
+
+
+
+
+
  
 
