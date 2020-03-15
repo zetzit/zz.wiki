@@ -90,6 +90,15 @@ Android is linux, so no further integration is required.
 
 
 
+# Rust 
+
+Rust bindings are emitted by default in target/$stage/rs/*.rs but the way they work is really inconvenient.
+If you actually want to use rust bindings, open a bug so i know there is interest to fixing this.
+
+
+
+
+
 
 
  
