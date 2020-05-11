@@ -4,5 +4,3 @@
 1. export a CMakeFile.txt for your library with "zz export esp32"
 2. in your esp projects CMakeLists.txt, use set(EXTRA_COMPONENT_DIRS path/to/some/zzlib/)
 
-
-
