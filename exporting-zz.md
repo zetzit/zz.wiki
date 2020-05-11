@@ -1,3 +1,4 @@
+# using zz in other ecosystems / platforms / languages
 
 one of the two zz goals is being able to write code that can be directly used in other ecosystems.
 Since it emits clean C abi, it will work fine with any language that has a C FFI.
