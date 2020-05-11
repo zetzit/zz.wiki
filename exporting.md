@@ -6,8 +6,8 @@ Since it emits clean C abi, it will work fine with any language that has a C FFI
 In addition to that, ZZ can also emits bindings for languages that are not directly C compatible.
 
 
-- [esp-idf (esp32)](../esp)
-- [nodejs](../nodejs)
-- [rust](../rust)
-- [android](../android)
+- [esp-idf (esp32)](esp)
+- [nodejs](nodejs)
+- [rust](rust)
+- [android](android)
 
