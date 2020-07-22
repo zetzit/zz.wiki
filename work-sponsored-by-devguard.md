@@ -1,7 +1,7 @@
 devguard.io is happy to sponsor some of the work that goes into making zetz usable for us.
 
 
-ZetZ is a C dialenct, for systems without dynamic memory, where C is and will remain the defacto standard system interface.
+ZetZ is a C dialect, for systems without dynamic memory, where C is and will remain the defacto standard system interface.
 you're encouraged to read everything about it here https://github.com/zetzit/zz
 
 
